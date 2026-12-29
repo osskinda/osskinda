@@ -10,6 +10,10 @@ Building at the intersection of **AI Agents** and **intelligent vehicles**.
 - **Knowledge-base retrieval service** — RAG pipeline with evaluation
 - **PlateVision** — license plate detection & recognition (computer vision)
 
+## Competitions
+
+- ARC Prize 2026 – ARC-AGI-3 (Kaggle): Bronze medal, 313 / 4,317, score 34.78 — https://www.kaggle.com/kindahomeless
+
 ## Stack
 
 Python · TypeScript/React · LLM APIs · RAG · MCP · Agent frameworks · PyTorch · C++
